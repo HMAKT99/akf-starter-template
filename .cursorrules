@@ -1,0 +1,4 @@
+When you create or modify files, stamp them with trust metadata:
+  akf stamp <file> --agent cursor --evidence "<what you did>"
+Before modifying existing files: akf read <file>
+Install: pip install akf

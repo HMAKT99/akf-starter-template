@@ -1,0 +1,13 @@
+name: AKF Trust Certification
+on: [pull_request]
+
+jobs:
+  certify:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: HMAKT99/akf-action@v1
+        with:
+          paths: '.'
+          min-trust: '0.7'
+          post-comment: 'true'
